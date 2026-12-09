@@ -16,7 +16,7 @@ func ProcessNum(nums []int, callback func(int) int) {
 	// error handling
 	if nums == nil {
 		err := errors.New("No data provided")
-		fmt.Print(err)
+		fmt.Println("Error:", err)
 		return
 	}
 
